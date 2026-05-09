@@ -1,11 +1,11 @@
-# 🌸 Mood Tracker – AI-Powered Springtime Mood Companion  
+#Mood Tracker – AI-Powered Springtime Mood Companion  
 **Developed for IngeniumSTEM Spring Hacks 1.0**
 
 Mood tracker is a calming web companion designed to help individuals manage **Seasonal Affective Disorder (SAD)** during the spring season. Built with Flask and integrated with Google's Gemini AI, it offers mood tracking, emotional insights, and a supportive chatbot for mental wellness.
 
 ---
 
-## 🌟 Features
+## Features
 
 - 📝 **Mood Tracker**  
   Log your daily mood using emojis and visualize trends over time.
@@ -32,7 +32,7 @@ Mood tracker is a calming web companion designed to help individuals manage **Se
 
 ## 🚀 Getting Started
 
-### 📦 Prerequisites
+### Prerequisites
 
 - Python 3.x  
 - `pip` (Python package installer)  
