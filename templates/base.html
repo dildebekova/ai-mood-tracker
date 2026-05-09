@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>AuraSpring | {% block title %}{% endblock title %}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand&family=Nunito&family=Poppins&family=Inter&family=Playfair+Display&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/smoothscroll/1.5.1/SmoothScroll.min.js"></script>
+    <link rel="shortcut icon" href="/static/lotus.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/@tailwindcss/typography@0.5.9/dist/typography.min.css" rel="stylesheet">
+  </head>
+  
+  <body class="font-[Nunito] {% if not_dashboard %} bg-gradient-to-br from-pink-200 via-white to-teal-200 md:overflow-hidden {% endif %} text-gray-900  cursor-[url('{{ url_for('static', filename='cursor.svg') }}'),_auto]">
+    {% if is_home %}
+
+    <nav class="px-16 pt-6">
+        <div class="flex items-center justify-between flex-wrap">
+            <div class="flex gap-6 text-lg font-semibold">
+                <a href="/" class="hover:text-pink-500 transition-all hover:cursor-[url('{{ url_for('static', filename='hover.svg') }}'),_auto]">Home</a>
+                <a href="/about" class="hover:text-pink-500 transition-all hover:cursor-[url('{{ url_for('static', filename='hover.svg') }}'),_auto]">About</a>
+                <a href="/contact" class="hover:text-pink-500 transition-all hover:cursor-[url('{{ url_for('static', filename='hover.svg') }}'),_auto]">Contact</a>
+            </div>
+        </div>
+    </nav>
+    {% endif %}
+    
+    {% block content %}
+    
+    {% endblock content %}
+  </body>
+</html>

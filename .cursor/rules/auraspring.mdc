@@ -1,0 +1,13 @@
+---
+description: AuraSpring Flask app — default agent rules (vibe / AI-assisted coding)
+alwaysApply: true
+---
+
+# AuraSpring
+
+- Stack: Flask + SQLAlchemy (SQLite `auraspring.db`), Jinja2 in `templates/`, Tailwind + `static/`.
+- Auth: `session['user_id']`. Protected routes: `dashboard`, `moodtracker`, `ai_chatbot`, `resources_library` (redirect to `login` if missing).
+- AI: `GEMINI_API_KEY` required for chat; `/chat` returns JSON `{ "reply": "<html>..." }`. Do not weaken the no-medical-advice stance in `SYSTEM_PROMPT` (`app.py`).
+- Secrets only via env (`SECRET_KEY`, `GEMINI_API_KEY`); never commit keys.
+- Keep diffs small; match existing Flask/Jinja/Tailwind patterns (`is_home`, `not_dashboard`, `dashboard_nav.html`).
+- Verify templates render and `/chat` JSON contract after non-trivial changes.

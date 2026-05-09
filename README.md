@@ -1,7 +1,7 @@
-# 🌸 AuraSpring – AI-Powered Springtime Mood Companion  
+# 🌸 Mood Tracker – AI-Powered Springtime Mood Companion  
 **Developed for IngeniumSTEM Spring Hacks 1.0**
 
-AuraSpring is a calming web companion designed to help individuals manage **Seasonal Affective Disorder (SAD)** during the spring season. Built with Flask and integrated with Google's Gemini AI, it offers mood tracking, emotional insights, and a supportive chatbot for mental wellness.
+Mood tracker is a calming web companion designed to help individuals manage **Seasonal Affective Disorder (SAD)** during the spring season. Built with Flask and integrated with Google's Gemini AI, it offers mood tracking, emotional insights, and a supportive chatbot for mental wellness.
 
 ---
 
@@ -13,11 +13,6 @@ AuraSpring is a calming web companion designed to help individuals manage **Seas
 - 💬 **AI Chatbot Companion**  
   Powered by Gemini AI, this chatbot offers comforting and empathetic responses.
 
-- 📚 **Resource Library**  
-  Access curated spring-focused mental health tips and self-care resources.
-
-- 📊 **Mood Visualization**  
-  View your emotional patterns with interactive charts.
 
 - 🔐 **User Accounts**  
   Secure login, signup, and personalized dashboards.
@@ -49,8 +44,8 @@ AuraSpring is a calming web companion designed to help individuals manage **Seas
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/your-username/auraspring.git
-cd auraspring
+git clone https://github.com/dildebekova/ai-mood-tracker.git
+cd moodtracker
 
 # 2. Create a virtual environment
 python -m venv .venv

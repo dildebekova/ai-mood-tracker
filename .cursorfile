@@ -1,0 +1,4 @@
+AuraSpring — Cursor / AI agents:
+- **AGENTS.md** — primary context (stack, routes, environment variables, change guidelines).
+- **.cursor/rules/** — agent rules (*.mdc; main rule file: **auraspring.mdc**).
+- **.cursorrules** (repo root, optional legacy pointer) → see the files above.
